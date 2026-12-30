@@ -53,8 +53,8 @@ uv pip install --python .venv -r requirements.txt
 ```
 
 The first run downloads the embedding model and builds the index in `.chroma/`.
-For the real agents, copy `.env.example` to `.env`, set the model and run
-`python -m agents.demo` without `--offline`. Tests: `python -m pytest`, or
+For the real agents, copy `.env.example` to `.env`, put your key in
+`GEMINI_API_KEY` and run `python -m agents.demo` without `--offline`. Tests: `python -m pytest`, or
 `python -m pytest -m "not embeddings"` for the fast ones.
 
 ## Interfaces for integration
@@ -83,6 +83,7 @@ shared MCP client can provide it; until then `course_tools.mcp_caller(server)` d
 
 - Knowledge base: 12 IT occupations and 338 skills from the ESCO API, 41 microcredentials, 421 indexed chunks.
 - Catalogue: provider facts were read from the provider pages. The ESCO skill mapping is ours and needs a human review.
-- Planner, Evaluator, tools and MCP course tools written; 46 tests pass. The agent tests use a scripted model.
+- Planner, Evaluator, tools and MCP course tools written; 50 tests pass. The agent tests use a scripted model.
 - Not done: a run with a real language model, registration on the shared MCP server, career guides, user interface.
 - Known gap: no free credential covers the essential skills of a user interface designer or an ICT business analyst.
+- Model: switched to the Gemini API free tier, `gemini-3.8-flash`. `LLM_PROVIDER` in `.env` still accepts `openai` and `ollama`. The run with the real model waits for a key.

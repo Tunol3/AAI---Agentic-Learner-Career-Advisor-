@@ -81,7 +81,7 @@ A single **Career Resources MCP server** exposes two tool modules: occupation se
 | Component | Technology |
 | --- | --- |
 | Programming language | Python |
-| LLM | OpenAI API or a compatible local model through Ollama |
+| LLM | Google Gemini API (free tier); OpenAI or a local Ollama model also supported |
 | Agent orchestration | LangGraph |
 | LLM and tool integration | LangChain |
 | Data validation | Pydantic |
