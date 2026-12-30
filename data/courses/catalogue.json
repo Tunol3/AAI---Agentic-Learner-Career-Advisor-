@@ -1,0 +1,1254 @@
+{
+ "about": [
+  "Real microcredentials. Titles, workloads, levels and provider_skills come from the page in url, read on the date in checked.",
+  "esco_skills is this project's own mapping to ESCO skill labels, not a claim by the provider.",
+  "price_eur: 0 is free. null means no verified price: Coursera certificates are paid, and Microsoft pages state no price for the assessment."
+ ],
+ "courses": [
+  {
+   "id": "google-data-analytics",
+   "title": "Google Data Analytics",
+   "issuer": "Google",
+   "platform": "Coursera",
+   "url": "https://www.coursera.org/professional-certificates/google-data-analytics",
+   "level": "beginner",
+   "hours": 260,
+   "hours_basis": "6 months at 10 hours a week, as stated; total computed at 52/12 weeks per month",
+   "price_eur": null,
+   "credential": "Professional Certificate",
+   "provider_skills": [
+    "Data Analysis",
+    "Data Cleansing",
+    "Data Visualization",
+    "Data Validation",
+    "Data Presentation",
+    "Data Ethics",
+    "R (Software)",
+    "Tableau Software",
+    "Spreadsheet Software"
+   ],
+   "esco_skills": [
+    "perform data cleansing",
+    "interpret current data",
+    "visual presentation techniques",
+    "deliver visual presentation of data",
+    "handle data samples",
+    "data quality assessment",
+    "R",
+    "report analysis results",
+    "information confidentiality"
+   ],
+   "prerequisites": [],
+   "prerequisite_note": "",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "google-advanced-data-analytics",
+   "title": "Google Advanced Data Analytics",
+   "issuer": "Google",
+   "platform": "Coursera",
+   "url": "https://www.coursera.org/professional-certificates/google-advanced-data-analytics",
+   "level": "advanced",
+   "hours": 260,
+   "hours_basis": "6 months at 10 hours a week, as stated; total computed at 52/12 weeks per month",
+   "price_eur": null,
+   "credential": "Professional Certificate",
+   "provider_skills": [
+    "Descriptive Statistics",
+    "Statistical Inference",
+    "Probability & Statistics",
+    "Correlation Analysis",
+    "Logistic Regression",
+    "Applied Machine Learning",
+    "Data Cleansing",
+    "NumPy"
+   ],
+   "esco_skills": [
+    "statistics",
+    "apply statistical analysis techniques",
+    "execute analytical mathematical calculations",
+    "data mining",
+    "perform data mining",
+    "utilise machine learning",
+    "perform data cleansing",
+    "Python (computer programming)"
+   ],
+   "prerequisites": [
+    "google-data-analytics"
+   ],
+   "prerequisite_note": "The provider assumes foundational analytical skills, which Google Data Analytics teaches.",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "google-cybersecurity",
+   "title": "Google Cybersecurity",
+   "issuer": "Google",
+   "platform": "Coursera",
+   "url": "https://www.coursera.org/professional-certificates/google-cybersecurity",
+   "level": "beginner",
+   "hours": 182,
+   "hours_basis": "6 months at 7 hours a week, as stated; total computed at 52/12 weeks per month",
+   "price_eur": null,
+   "credential": "Professional Certificate",
+   "provider_skills": [
+    "Threat Management",
+    "Hardening",
+    "Incident Response",
+    "Network Protocols",
+    "Vulnerability Management",
+    "Network Security",
+    "Intrusion Detection and Prevention",
+    "Cloud Security",
+    "SQL",
+    "Python Programming",
+    "Linux"
+   ],
+   "esco_skills": [
+    "cyber attack counter-measures",
+    "ICT network security risks",
+    "identify ICT system weaknesses",
+    "cyber security",
+    "identify ICT security risks",
+    "Python (computer programming)"
+   ],
+   "prerequisites": [],
+   "prerequisite_note": "",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "google-it-support",
+   "title": "Google IT Support",
+   "issuer": "Google",
+   "platform": "Coursera",
+   "url": "https://www.coursera.org/professional-certificates/google-it-support",
+   "level": "beginner",
+   "hours": 130,
+   "hours_basis": "3 months at 10 hours a week, as stated; total computed at 52/12 weeks per month",
+   "price_eur": null,
+   "credential": "Professional Certificate",
+   "provider_skills": [
+    "Operating System Administration",
+    "IT Infrastructure",
+    "Network Troubleshooting",
+    "Systems Administration",
+    "TCP/IP",
+    "Computer Hardware",
+    "Network Security"
+   ],
+   "esco_skills": [
+    "support ICT system users",
+    "ICT infrastructure",
+    "hardware components",
+    "administer ICT system",
+    "perform ICT troubleshooting",
+    "solve ICT system problems",
+    "provide ICT support"
+   ],
+   "prerequisites": [],
+   "prerequisite_note": "",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "google-it-automation",
+   "title": "Google IT Automation with Python",
+   "issuer": "Google",
+   "platform": "Coursera",
+   "url": "https://www.coursera.org/professional-certificates/google-it-automation",
+   "level": "advanced",
+   "hours": 260,
+   "hours_basis": "6 months at 10 hours a week, as stated; total computed at 52/12 weeks per month",
+   "price_eur": null,
+   "credential": "Professional Certificate",
+   "provider_skills": [
+    "IT Automation",
+    "Version Control",
+    "Configuration Management",
+    "Unit Testing",
+    "Scripting",
+    "Containerization",
+    "CI/CD",
+    "Python Programming",
+    "Virtual Machines"
+   ],
+   "esco_skills": [
+    "Python (computer programming)",
+    "use scripting programming",
+    "computer programming",
+    "tools for software configuration management",
+    "debug software",
+    "cloud technologies"
+   ],
+   "prerequisites": [],
+   "prerequisite_note": "The provider designed it for people already working in the industry.",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "google-project-management",
+   "title": "Google Project Management",
+   "issuer": "Google",
+   "platform": "Coursera",
+   "url": "https://www.coursera.org/professional-certificates/google-project-management",
+   "level": "beginner",
+   "hours": 260,
+   "hours_basis": "6 months at 10 hours a week, as stated; total computed at 52/12 weeks per month",
+   "price_eur": null,
+   "credential": "Professional Certificate",
+   "provider_skills": [
+    "Project Management Life Cycle",
+    "Project Planning",
+    "Stakeholder Analysis",
+    "Agile Project Management",
+    "Project Risk Management",
+    "Change Management",
+    "Quality Management"
+   ],
+   "esco_skills": [
+    "project management",
+    "ICT project management methodologies",
+    "Agile project management",
+    "apply change management"
+   ],
+   "prerequisites": [],
+   "prerequisite_note": "",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "google-ux-design",
+   "title": "Google UX Design",
+   "issuer": "Google",
+   "platform": "Coursera",
+   "url": "https://www.coursera.org/professional-certificates/google-ux-design",
+   "level": "beginner",
+   "hours": 260,
+   "hours_basis": "6 months at 10 hours a week, as stated; total computed at 52/12 weeks per month",
+   "price_eur": null,
+   "credential": "Professional Certificate",
+   "provider_skills": [
+    "User Research",
+    "User Experience Design",
+    "Wireframing",
+    "Usability Testing",
+    "Responsive Web Design",
+    "Storyboarding",
+    "Figma (Design Software)"
+   ],
+   "esco_skills": [
+    "design user interface",
+    "create website wireframe",
+    "utilise methodologies for user centered design",
+    "application usability",
+    "human-computer interaction",
+    "assess users' interaction with ICT applications",
+    "design process",
+    "draw design sketches",
+    "interact with users to gather requirements"
+   ],
+   "prerequisites": [],
+   "prerequisite_note": "",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ibm-data-analyst",
+   "title": "IBM Data Analyst",
+   "issuer": "IBM",
+   "platform": "Coursera",
+   "url": "https://www.coursera.org/professional-certificates/ibm-data-analyst",
+   "level": "beginner",
+   "hours": 173,
+   "hours_basis": "4 months at 10 hours a week, as stated; total computed at 52/12 weeks per month",
+   "price_eur": null,
+   "credential": "Professional Certificate",
+   "provider_skills": [
+    "Data Analysis",
+    "Data Visualization",
+    "Exploratory Data Analysis",
+    "Web Scraping",
+    "Dashboard Creation",
+    "Data Storytelling",
+    "Microsoft Excel",
+    "Python Programming",
+    "SQL",
+    "IBM Cognos Analytics"
+   ],
+   "esco_skills": [
+    "Python (computer programming)",
+    "query languages",
+    "collect ICT data",
+    "visual presentation techniques",
+    "deliver visual presentation of data",
+    "interpret current data",
+    "business intelligence",
+    "report analysis results"
+   ],
+   "prerequisites": [],
+   "prerequisite_note": "",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ibm-data-science",
+   "title": "IBM Data Science",
+   "issuer": "IBM",
+   "platform": "Coursera",
+   "url": "https://www.coursera.org/professional-certificates/ibm-data-science",
+   "level": "beginner",
+   "hours": 173,
+   "hours_basis": "4 months at 10 hours a week, as stated; total computed at 52/12 weeks per month",
+   "price_eur": null,
+   "credential": "Professional Certificate",
+   "provider_skills": [
+    "Supervised Learning",
+    "Unsupervised Learning",
+    "Exploratory Data Analysis",
+    "Data Visualization",
+    "Web Scraping",
+    "SQL",
+    "Relational Databases",
+    "Python Programming",
+    "Jupyter"
+   ],
+   "esco_skills": [
+    "Python (computer programming)",
+    "query languages",
+    "utilise machine learning",
+    "data mining",
+    "perform data mining",
+    "collect ICT data",
+    "visual presentation techniques",
+    "deliver visual presentation of data",
+    "interpret current data"
+   ],
+   "prerequisites": [],
+   "prerequisite_note": "",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ibm-data-engineer",
+   "title": "IBM Data Engineering",
+   "issuer": "IBM",
+   "platform": "Coursera",
+   "url": "https://www.coursera.org/professional-certificates/ibm-data-engineer",
+   "level": "beginner",
+   "hours": 260,
+   "hours_basis": "6 months at 10 hours a week, as stated; total computed at 52/12 weeks per month",
+   "price_eur": null,
+   "credential": "Professional Certificate",
+   "provider_skills": [
+    "Data Warehousing",
+    "Database Administration",
+    "Database Design",
+    "Extract, Transform, Load",
+    "Data Pipelines",
+    "NoSQL",
+    "Apache Spark",
+    "Apache Hadoop",
+    "SQL",
+    "Python Programming",
+    "Bash (Scripting Language)"
+   ],
+   "esco_skills": [
+    "data extraction, transformation and loading tools",
+    "establish data processes",
+    "integrate ICT data",
+    "analyse big data",
+    "unstructured data",
+    "database management systems",
+    "manage database",
+    "design database scheme",
+    "query languages",
+    "data storage",
+    "Python (computer programming)",
+    "use scripting programming"
+   ],
+   "prerequisites": [],
+   "prerequisite_note": "",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ibm-full-stack-cloud-developer",
+   "title": "IBM Full Stack Software Developer",
+   "issuer": "IBM",
+   "platform": "Coursera",
+   "url": "https://www.coursera.org/professional-certificates/ibm-full-stack-cloud-developer",
+   "level": "beginner",
+   "hours": 260,
+   "hours_basis": "6 months at 10 hours a week, as stated; total computed at 52/12 weeks per month",
+   "price_eur": null,
+   "credential": "Professional Certificate",
+   "provider_skills": [
+    "Front-End Web Development",
+    "Cloud-Native Computing",
+    "CI/CD",
+    "Unit Testing",
+    "Kubernetes",
+    "Javascript",
+    "HTML and CSS",
+    "Node.JS",
+    "Git (Version Control System)",
+    "Python Programming"
+   ],
+   "esco_skills": [
+    "web programming",
+    "implement front-end website design",
+    "use markup languages",
+    "style sheet languages",
+    "JavaScript",
+    "computer programming",
+    "cloud technologies",
+    "tools for software configuration management",
+    "Python (computer programming)"
+   ],
+   "prerequisites": [],
+   "prerequisite_note": "",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ibm-cybersecurity-analyst",
+   "title": "IBM Cybersecurity Analyst",
+   "issuer": "IBM",
+   "platform": "Coursera",
+   "url": "https://www.coursera.org/professional-certificates/ibm-cybersecurity-analyst",
+   "level": "beginner",
+   "hours": 173,
+   "hours_basis": "4 months at 10 hours a week, as stated; total computed at 52/12 weeks per month",
+   "price_eur": null,
+   "credential": "Professional Certificate",
+   "provider_skills": [
+    "Incident Response",
+    "Penetration Testing",
+    "Network Security",
+    "Governance Risk Management and Compliance",
+    "Encryption",
+    "Identity and Access Management",
+    "Digital Forensics",
+    "Database Management",
+    "Linux"
+   ],
+   "esco_skills": [
+    "cyber attack counter-measures",
+    "ICT network security risks",
+    "identify ICT system weaknesses",
+    "manage IT security compliances",
+    "maintain ICT identity management",
+    "cyber security",
+    "ICT encryption",
+    "computer forensics"
+   ],
+   "prerequisites": [],
+   "prerequisite_note": "",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "meta-front-end-developer",
+   "title": "Meta Front-End Developer",
+   "issuer": "Meta",
+   "platform": "Coursera",
+   "url": "https://www.coursera.org/professional-certificates/meta-front-end-developer",
+   "level": "beginner",
+   "hours": 182,
+   "hours_basis": "7 months at 6 hours a week, as stated; total computed at 52/12 weeks per month",
+   "price_eur": null,
+   "credential": "Professional Certificate",
+   "provider_skills": [
+    "Web Design and Development",
+    "Hypertext Markup Language (HTML)",
+    "Cascading Style Sheets (CSS)",
+    "Javascript",
+    "UI Components",
+    "Wireframing",
+    "User Interface (UI)",
+    "Unit Testing",
+    "Figma (Design Software)"
+   ],
+   "esco_skills": [
+    "web programming",
+    "implement front-end website design",
+    "use markup languages",
+    "style sheet languages",
+    "CSS",
+    "JavaScript",
+    "computer programming",
+    "design user interface",
+    "create website wireframe"
+   ],
+   "prerequisites": [],
+   "prerequisite_note": "",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "meta-back-end-developer",
+   "title": "Meta Back-End Developer",
+   "issuer": "Meta",
+   "platform": "Coursera",
+   "url": "https://www.coursera.org/professional-certificates/meta-back-end-developer",
+   "level": "beginner",
+   "hours": 208,
+   "hours_basis": "8 months at 6 hours a week, as stated; total computed at 52/12 weeks per month",
+   "price_eur": null,
+   "credential": "Professional Certificate",
+   "provider_skills": [
+    "Back-End Web Development",
+    "Restful API",
+    "Data Structures",
+    "Object Oriented Programming (OOP)",
+    "Version Control",
+    "Relational Databases",
+    "Python Programming",
+    "Django (Web Framework)",
+    "GitHub"
+   ],
+   "esco_skills": [
+    "computer programming",
+    "web programming",
+    "Python (computer programming)",
+    "use object-oriented programming",
+    "tools for software configuration management",
+    "use software libraries",
+    "database management systems"
+   ],
+   "prerequisites": [],
+   "prerequisite_note": "",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "meta-database-engineer",
+   "title": "Meta Database Engineer",
+   "issuer": "Meta",
+   "platform": "Coursera",
+   "url": "https://www.coursera.org/professional-certificates/meta-database-engineer",
+   "level": "beginner",
+   "hours": 156,
+   "hours_basis": "6 months at 6 hours a week, as stated; total computed at 52/12 weeks per month",
+   "price_eur": null,
+   "credential": "Professional Certificate",
+   "provider_skills": [
+    "Database Architecture and Administration",
+    "Database Management",
+    "Data Warehousing",
+    "Data Architecture",
+    "Software Versioning",
+    "Linux",
+    "MySQL",
+    "Django (Web Framework)"
+   ],
+   "esco_skills": [
+    "database management systems",
+    "manage database",
+    "create data models",
+    "data models",
+    "design database scheme",
+    "operate relational database management system",
+    "query languages",
+    "MySQL"
+   ],
+   "prerequisites": [],
+   "prerequisite_note": "",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "microsoft-power-bi-data-analyst",
+   "title": "Microsoft Power BI Data Analyst",
+   "issuer": "Microsoft",
+   "platform": "Coursera",
+   "url": "https://www.coursera.org/professional-certificates/microsoft-power-bi-data-analyst",
+   "level": "beginner",
+   "hours": 217,
+   "hours_basis": "5 months at 10 hours a week, as stated; total computed at 52/12 weeks per month",
+   "price_eur": null,
+   "credential": "Professional Certificate",
+   "provider_skills": [
+    "Business Intelligence",
+    "Data Visualization",
+    "Dashboard Creation",
+    "Descriptive Statistics",
+    "Data Integrity",
+    "Data Security",
+    "Power BI",
+    "SQL",
+    "Microsoft Excel"
+   ],
+   "esco_skills": [
+    "business intelligence",
+    "visual presentation techniques",
+    "deliver visual presentation of data",
+    "data models",
+    "create data models",
+    "query languages",
+    "interpret current data",
+    "report analysis results"
+   ],
+   "prerequisites": [],
+   "prerequisite_note": "",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "aws-cloud-technology-consultant",
+   "title": "AWS Cloud Technology Consultant",
+   "issuer": "Amazon Web Services",
+   "platform": "Coursera",
+   "url": "https://www.coursera.org/professional-certificates/aws-cloud-technology-consultant",
+   "level": "beginner",
+   "hours": 173,
+   "hours_basis": "4 months at 10 hours a week, as stated; total computed at 52/12 weeks per month",
+   "price_eur": null,
+   "credential": "Professional Certificate",
+   "provider_skills": [
+    "Infrastructure as Code (IaC)",
+    "Cloud Management",
+    "Identity and Access Management",
+    "Cloud Computing Architecture",
+    "Software Development Life Cycle",
+    "AWS CloudFormation",
+    "Amazon CloudWatch"
+   ],
+   "esco_skills": [
+    "cloud technologies",
+    "systems development life-cycle",
+    "maintain ICT identity management",
+    "monitor system performance"
+   ],
+   "prerequisites": [],
+   "prerequisite_note": "",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "cisco-python-essentials-1",
+   "title": "Python Essentials 1",
+   "issuer": "Cisco Networking Academy",
+   "platform": "Cisco Networking Academy",
+   "url": "https://www.netacad.com/courses/python-essentials-1",
+   "level": "beginner",
+   "hours": 30,
+   "hours_basis": "30 hours, as stated",
+   "price_eur": 0,
+   "credential": "Digital badge",
+   "provider_skills": [
+    "Python",
+    "Basic Python Programming",
+    "Algorithmic Thinking",
+    "Computer Programming",
+    "Procedural Programming"
+   ],
+   "esco_skills": [
+    "Python (computer programming)",
+    "computer programming",
+    "debug software"
+   ],
+   "prerequisites": [],
+   "prerequisite_note": "",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "cisco-python-essentials-2",
+   "title": "Python Essentials 2",
+   "issuer": "Cisco Networking Academy",
+   "platform": "Cisco Networking Academy",
+   "url": "https://www.netacad.com/courses/python-essentials-2",
+   "level": "intermediate",
+   "hours": 40,
+   "hours_basis": "40 hours, as stated",
+   "price_eur": 0,
+   "credential": "Digital badge",
+   "provider_skills": [
+    "Python",
+    "Object Oriented Programming",
+    "Modules",
+    "Packages",
+    "PIP",
+    "Exceptions"
+   ],
+   "esco_skills": [
+    "Python (computer programming)",
+    "computer programming",
+    "use object-oriented programming",
+    "use software libraries"
+   ],
+   "prerequisites": [
+    "cisco-python-essentials-1"
+   ],
+   "prerequisite_note": "Second course of the series, for learners who know the basics of Python.",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "cisco-data-analytics-essentials",
+   "title": "Data Analytics Essentials",
+   "issuer": "Cisco Networking Academy",
+   "platform": "Cisco Networking Academy",
+   "url": "https://www.netacad.com/courses/data-analytics-essentials",
+   "level": "beginner",
+   "hours": 30,
+   "hours_basis": "30 hours, as stated",
+   "price_eur": 0,
+   "credential": "Digital badge",
+   "provider_skills": [
+    "Excel",
+    "Data Storytelling",
+    "Tableau",
+    "SQL",
+    "Data Analysis",
+    "Data Visualization",
+    "Dashboard"
+   ],
+   "esco_skills": [
+    "query languages",
+    "perform data cleansing",
+    "statistics",
+    "visual presentation techniques",
+    "deliver visual presentation of data",
+    "interpret current data",
+    "business intelligence",
+    "collect ICT data"
+   ],
+   "prerequisites": [],
+   "prerequisite_note": "",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "cisco-introduction-to-cybersecurity",
+   "title": "Introduction to Cybersecurity",
+   "issuer": "Cisco Networking Academy",
+   "platform": "Cisco Networking Academy",
+   "url": "https://www.netacad.com/courses/introduction-to-cybersecurity",
+   "level": "beginner",
+   "hours": 6,
+   "hours_basis": "6 hours, as stated",
+   "price_eur": 0,
+   "credential": "Digital badge",
+   "provider_skills": [
+    "Cyber Best Practices",
+    "Privacy And Data Confidentiality",
+    "Cybersecurity",
+    "Network Vulnerabilities",
+    "Threat Detection"
+   ],
+   "esco_skills": [
+    "cyber security",
+    "information confidentiality",
+    "ICT network security risks"
+   ],
+   "prerequisites": [],
+   "prerequisite_note": "",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "cisco-networking-basics",
+   "title": "Networking Basics",
+   "issuer": "Cisco Networking Academy",
+   "platform": "Cisco Networking Academy",
+   "url": "https://www.netacad.com/courses/networking-basics",
+   "level": "beginner",
+   "hours": 22,
+   "hours_basis": "22 hours, as stated",
+   "price_eur": 0,
+   "credential": "Digital badge",
+   "provider_skills": [
+    "Application Layer Services",
+    "Network Media",
+    "Network Types",
+    "IPv4 Addresses",
+    "Wireless Access",
+    "Protocols Standards"
+   ],
+   "esco_skills": [
+    "ICT network routing",
+    "maintain internet protocol configuration",
+    "implement ICT network diagnostic tools"
+   ],
+   "prerequisites": [],
+   "prerequisite_note": "",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "cisco-network-defense",
+   "title": "Network Defense",
+   "issuer": "Cisco Networking Academy",
+   "platform": "Cisco Networking Academy",
+   "url": "https://www.netacad.com/courses/network-defense",
+   "level": "beginner",
+   "hours": 27,
+   "hours_basis": "27 hours, as stated",
+   "price_eur": 0,
+   "credential": "Digital badge",
+   "provider_skills": [
+    "Cloud Security",
+    "Network Hardening",
+    "Security Policies/Regulations/Standards",
+    "Evaluating Alerts",
+    "Defense-in-Depth",
+    "Firewalls",
+    "Access Controls",
+    "Public Key Cryptography"
+   ],
+   "esco_skills": [
+    "define firewall rules",
+    "cyber attack counter-measures",
+    "ICT network security risks",
+    "ICT encryption",
+    "manage system security",
+    "maintain ICT identity management"
+   ],
+   "prerequisites": [],
+   "prerequisite_note": "",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "cisco-endpoint-security",
+   "title": "Endpoint Security",
+   "issuer": "Cisco Networking Academy",
+   "platform": "Cisco Networking Academy",
+   "url": "https://www.netacad.com/courses/endpoint-security",
+   "level": "beginner",
+   "hours": 27,
+   "hours_basis": "27 hours, as stated",
+   "price_eur": 0,
+   "credential": "Digital badge",
+   "provider_skills": [
+    "Windows Security",
+    "Antimalware Protection",
+    "Host-based Intrusion Prevention",
+    "Linux Basics",
+    "Mitigating Common Network Attacks",
+    "Common Cyber Threats",
+    "System And Endpoint Protection"
+   ],
+   "esco_skills": [
+    "cyber attack counter-measures",
+    "identify ICT system weaknesses",
+    "ICT network security risks",
+    "manage system security"
+   ],
+   "prerequisites": [],
+   "prerequisite_note": "",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "cisco-linux-essentials",
+   "title": "Linux Essentials",
+   "issuer": "Cisco Networking Academy",
+   "platform": "Cisco Networking Academy",
+   "url": "https://www.netacad.com/courses/linux-essentials",
+   "level": "intermediate",
+   "hours": 70,
+   "hours_basis": "70 hours, as stated",
+   "price_eur": 0,
+   "credential": "Course completion; no badge is listed on the page",
+   "provider_skills": [
+    "Linux operating system",
+    "Linux command line",
+    "Linux security and file permission"
+   ],
+   "esco_skills": [
+    "administer ICT system",
+    "use scripting programming"
+   ],
+   "prerequisites": [],
+   "prerequisite_note": "",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "kaggle-python",
+   "title": "Python",
+   "issuer": "Kaggle",
+   "platform": "Kaggle Learn",
+   "url": "https://www.kaggle.com/learn/python",
+   "level": "beginner",
+   "hours": 5,
+   "hours_basis": "5 hours to earn the certificate, estimated by the provider",
+   "price_eur": 0,
+   "credential": "Certificate of completion",
+   "provider_skills": [
+    "Functions",
+    "Booleans and Conditionals",
+    "Lists",
+    "Loops and List Comprehensions",
+    "Strings and Dictionaries",
+    "External Libraries"
+   ],
+   "esco_skills": [
+    "Python (computer programming)",
+    "computer programming",
+    "use software libraries"
+   ],
+   "prerequisites": [],
+   "prerequisite_note": "The provider says it builds on its Intro to Programming course.",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "kaggle-pandas",
+   "title": "Pandas",
+   "issuer": "Kaggle",
+   "platform": "Kaggle Learn",
+   "url": "https://www.kaggle.com/learn/pandas",
+   "level": "beginner",
+   "hours": 4,
+   "hours_basis": "4 hours to earn the certificate, estimated by the provider",
+   "price_eur": 0,
+   "credential": "Certificate of completion",
+   "provider_skills": [
+    "Indexing, Selecting & Assigning",
+    "Summary Functions",
+    "Grouping and Sorting",
+    "Data Types and Missing Values",
+    "Renaming and Combining"
+   ],
+   "esco_skills": [
+    "handle data samples",
+    "perform data cleansing",
+    "integrate ICT data",
+    "use software libraries"
+   ],
+   "prerequisites": [
+    "kaggle-python"
+   ],
+   "prerequisite_note": "The provider says it builds on its Python course.",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "kaggle-intro-to-machine-learning",
+   "title": "Intro to Machine Learning",
+   "issuer": "Kaggle",
+   "platform": "Kaggle Learn",
+   "url": "https://www.kaggle.com/learn/intro-to-machine-learning",
+   "level": "beginner",
+   "hours": 3,
+   "hours_basis": "3 hours to earn the certificate, estimated by the provider",
+   "price_eur": 0,
+   "credential": "Certificate of completion",
+   "provider_skills": [
+    "Basic Data Exploration",
+    "Model Validation",
+    "Underfitting and Overfitting",
+    "Random Forests"
+   ],
+   "esco_skills": [
+    "utilise machine learning",
+    "data mining"
+   ],
+   "prerequisites": [
+    "kaggle-python"
+   ],
+   "prerequisite_note": "The provider says it builds on its Python course.",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "fcc-relational-databases",
+   "title": "Relational Databases Certification",
+   "issuer": "freeCodeCamp",
+   "platform": "freeCodeCamp",
+   "url": "https://www.freecodecamp.org/learn/relational-databases-v9/",
+   "level": "beginner",
+   "hours": 300,
+   "hours_basis": "About 300 hours, from the freeCodeCamp forum announcement of the certification; the course page states no hours. Level assigned by the project: the course page states none.",
+   "price_eur": 0,
+   "credential": "Verified certification (projects and exam)",
+   "provider_skills": [
+    "SQL and PostgreSQL",
+    "Bash Scripting",
+    "Git"
+   ],
+   "esco_skills": [
+    "query languages",
+    "database management systems",
+    "operate relational database management system",
+    "use scripting programming",
+    "tools for software configuration management",
+    "PostgreSQL",
+    "integrated development environment software"
+   ],
+   "prerequisites": [],
+   "prerequisite_note": "",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ms-configure-and-migrate-to-azure-database-for-postgresql",
+   "title": "Configure and migrate to Azure Database for PostgreSQL",
+   "issuer": "Microsoft",
+   "platform": "Microsoft Learn",
+   "url": "https://learn.microsoft.com/en-us/credentials/applied-skills/configure-and-migrate-to-azure-database-for-postgresql/",
+   "level": "intermediate",
+   "hours": 6.4,
+   "hours_basis": "383 minutes for the preparation learning path in the Microsoft Learn catalogue; assessment lab not included",
+   "price_eur": null,
+   "credential": "Microsoft Applied Skills",
+   "provider_skills": [
+    "PostgreSQL",
+    "Database migration",
+    "Database configuration"
+   ],
+   "esco_skills": [
+    "PostgreSQL",
+    "migrate existing data",
+    "manage database"
+   ],
+   "prerequisites": [],
+   "prerequisite_note": "The provider expects experience with PostgreSQL and Azure networking.",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ms-migrate-sql-workloads-azure-sql-database",
+   "title": "Migrate SQL Server workloads to Azure SQL Database",
+   "issuer": "Microsoft",
+   "platform": "Microsoft Learn",
+   "url": "https://learn.microsoft.com/en-us/credentials/applied-skills/migrate-sql-workloads-azure-sql-database/",
+   "level": "intermediate",
+   "hours": 9.2,
+   "hours_basis": "550 minutes for the preparation learning path in the Microsoft Learn catalogue; assessment lab not included",
+   "price_eur": null,
+   "credential": "Microsoft Applied Skills",
+   "provider_skills": [
+    "SQL Server",
+    "Azure SQL Database",
+    "Migration assessment"
+   ],
+   "esco_skills": [
+    "SQL Server",
+    "migrate existing data",
+    "manage database"
+   ],
+   "prerequisites": [],
+   "prerequisite_note": "The provider expects a solid understanding of SQL Server.",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ms-develop-data-driven-applications-by-using-microsoft-azure-sql-database",
+   "title": "Develop data-driven applications by using Microsoft Azure SQL Database",
+   "issuer": "Microsoft",
+   "platform": "Microsoft Learn",
+   "url": "https://learn.microsoft.com/en-us/credentials/applied-skills/develop-data-driven-applications-by-using-microsoft-azure-sql-database/",
+   "level": "intermediate",
+   "hours": 5.9,
+   "hours_basis": "355 minutes for the preparation learning path in the Microsoft Learn catalogue; assessment lab not included",
+   "price_eur": null,
+   "credential": "Microsoft Applied Skills",
+   "provider_skills": [
+    "Azure SQL Database",
+    "Data-driven applications",
+    "REST APIs"
+   ],
+   "esco_skills": [
+    "database development tools",
+    "SQL Server",
+    "cloud technologies"
+   ],
+   "prerequisites": [],
+   "prerequisite_note": "The provider expects experience developing data-driven applications.",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ms-implement-a-real-time-intelligence-solution-with-microsoft-fabric",
+   "title": "Implement a Real-Time Intelligence solution with Microsoft Fabric",
+   "issuer": "Microsoft",
+   "platform": "Microsoft Learn",
+   "url": "https://learn.microsoft.com/en-us/credentials/applied-skills/implement-a-real-time-intelligence-solution-with-microsoft-fabric/",
+   "level": "intermediate",
+   "hours": 5.5,
+   "hours_basis": "331 minutes for the preparation learning path in the Microsoft Learn catalogue; assessment lab not included",
+   "price_eur": null,
+   "credential": "Microsoft Applied Skills",
+   "provider_skills": [
+    "Eventstreams",
+    "Streaming data",
+    "Real-time dashboards",
+    "Data loading"
+   ],
+   "esco_skills": [
+    "establish data processes",
+    "analyse big data",
+    "integrate ICT data",
+    "deliver visual presentation of data"
+   ],
+   "prerequisites": [],
+   "prerequisite_note": "The provider expects proficiency in KQL and familiarity with data transformation.",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ms-get-started-with-classes-properties-and-methods-in-c-sharp",
+   "title": "Get started with classes, properties, and methods in C#",
+   "issuer": "Microsoft",
+   "platform": "Microsoft Learn",
+   "url": "https://learn.microsoft.com/en-us/credentials/applied-skills/get-started-with-classes-properties-and-methods-in-c-sharp/",
+   "level": "beginner",
+   "hours": 4.7,
+   "hours_basis": "283 minutes for the preparation learning path in the Microsoft Learn catalogue; assessment lab not included",
+   "price_eur": null,
+   "credential": "Microsoft Applied Skills",
+   "provider_skills": [
+    "C#",
+    "Classes",
+    "Properties",
+    "Methods"
+   ],
+   "esco_skills": [
+    "C#",
+    "use object-oriented programming",
+    "computer programming"
+   ],
+   "prerequisites": [],
+   "prerequisite_note": "The provider expects a basic understanding of Visual Studio Code and C#.",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ms-get-started-with-azure-management-tasks",
+   "title": "Get started with Azure management tasks",
+   "issuer": "Microsoft",
+   "platform": "Microsoft Learn",
+   "url": "https://learn.microsoft.com/en-us/credentials/applied-skills/get-started-with-azure-management-tasks/",
+   "level": "beginner",
+   "hours": 2.0,
+   "hours_basis": "121 minutes for the preparation learning path in the Microsoft Learn catalogue; assessment lab not included",
+   "price_eur": null,
+   "credential": "Microsoft Applied Skills",
+   "provider_skills": [
+    "Azure compute",
+    "Azure networking",
+    "Azure storage"
+   ],
+   "esco_skills": [
+    "cloud technologies",
+    "data storage"
+   ],
+   "prerequisites": [],
+   "prerequisite_note": "The provider expects familiarity with Azure services.",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ms-get-started-with-cloud-security-and-monitoring-tasks",
+   "title": "Get started with cloud security and monitoring tasks",
+   "issuer": "Microsoft",
+   "platform": "Microsoft Learn",
+   "url": "https://learn.microsoft.com/en-us/credentials/applied-skills/get-started-with-cloud-security-and-monitoring-tasks/",
+   "level": "beginner",
+   "hours": 4.6,
+   "hours_basis": "276 minutes for the preparation learning path in the Microsoft Learn catalogue; assessment lab not included",
+   "price_eur": null,
+   "credential": "Microsoft Applied Skills",
+   "provider_skills": [
+    "Azure security",
+    "Governance",
+    "Monitoring"
+   ],
+   "esco_skills": [
+    "manage system security",
+    "monitor system performance",
+    "cloud technologies"
+   ],
+   "prerequisites": [],
+   "prerequisite_note": "The provider expects familiarity with Azure services.",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ms-get-started-with-identities-and-access-using-microsoft-entra",
+   "title": "Get started with identities and access using Microsoft Entra",
+   "issuer": "Microsoft",
+   "platform": "Microsoft Learn",
+   "url": "https://learn.microsoft.com/en-us/credentials/applied-skills/get-started-with-identities-and-access-using-microsoft-entra/",
+   "level": "beginner",
+   "hours": 4.2,
+   "hours_basis": "253 minutes for the preparation learning path in the Microsoft Learn catalogue; assessment lab not included",
+   "price_eur": null,
+   "credential": "Microsoft Applied Skills",
+   "provider_skills": [
+    "Identity management",
+    "Access management",
+    "Microsoft Entra"
+   ],
+   "esco_skills": [
+    "maintain ICT identity management"
+   ],
+   "prerequisites": [],
+   "prerequisite_note": "The provider expects familiarity with Microsoft Entra ID.",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ms-deploy-and-configure-azure-monitor",
+   "title": "Deploy and configure Azure Monitor",
+   "issuer": "Microsoft",
+   "platform": "Microsoft Learn",
+   "url": "https://learn.microsoft.com/en-us/credentials/applied-skills/deploy-and-configure-azure-monitor/",
+   "level": "intermediate",
+   "hours": 4.2,
+   "hours_basis": "254 minutes for the preparation learning path in the Microsoft Learn catalogue; assessment lab not included",
+   "price_eur": null,
+   "credential": "Microsoft Applied Skills",
+   "provider_skills": [
+    "Azure Monitor",
+    "Infrastructure monitoring"
+   ],
+   "esco_skills": [
+    "monitor system performance"
+   ],
+   "prerequisites": [],
+   "prerequisite_note": "The provider expects familiarity with operating systems, networking, servers and virtualization.",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ms-administer-active-directory-domain-services",
+   "title": "Administer Active Directory Domain Services",
+   "issuer": "Microsoft",
+   "platform": "Microsoft Learn",
+   "url": "https://learn.microsoft.com/en-us/credentials/applied-skills/administer-active-directory-domain-services/",
+   "level": "intermediate",
+   "hours": 5.2,
+   "hours_basis": "313 minutes for the preparation learning path in the Microsoft Learn catalogue; assessment lab not included",
+   "price_eur": null,
+   "credential": "Microsoft Applied Skills",
+   "provider_skills": [
+    "Active Directory Domain Services"
+   ],
+   "esco_skills": [
+    "administer ICT system",
+    "maintain ICT identity management"
+   ],
+   "prerequisites": [],
+   "prerequisite_note": "The provider expects familiarity with Windows Server, networking and PowerShell basics.",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ms-configure-secure-workloads-use-azure-virtual-networking",
+   "title": "Configure secure access to your workloads using Azure networking",
+   "issuer": "Microsoft",
+   "platform": "Microsoft Learn",
+   "url": "https://learn.microsoft.com/en-us/credentials/applied-skills/configure-secure-workloads-use-azure-virtual-networking/",
+   "level": "intermediate",
+   "hours": 6.0,
+   "hours_basis": "363 minutes for the preparation learning path in the Microsoft Learn catalogue; assessment lab not included",
+   "price_eur": null,
+   "credential": "Microsoft Applied Skills",
+   "provider_skills": [
+    "Azure virtual networking",
+    "Azure Firewall",
+    "DNS"
+   ],
+   "esco_skills": [
+    "define firewall rules",
+    "manage system security",
+    "cloud technologies"
+   ],
+   "prerequisites": [],
+   "prerequisite_note": "The provider expects familiarity with Azure, basic networking and DNS.",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ms-defend-against-cyberthreats-with-microsoft-defender-xdr",
+   "title": "Defend against cyberthreats with Microsoft Defender XDR",
+   "issuer": "Microsoft",
+   "platform": "Microsoft Learn",
+   "url": "https://learn.microsoft.com/en-us/credentials/applied-skills/defend-against-cyberthreats-with-microsoft-defender-xdr/",
+   "level": "intermediate",
+   "hours": 4.9,
+   "hours_basis": "292 minutes for the preparation learning path in the Microsoft Learn catalogue; assessment lab not included",
+   "price_eur": null,
+   "credential": "Microsoft Applied Skills",
+   "provider_skills": [
+    "Microsoft Defender XDR",
+    "Threat detection",
+    "Threat response"
+   ],
+   "esco_skills": [
+    "cyber attack counter-measures"
+   ],
+   "prerequisites": [],
+   "prerequisite_note": "The provider expects experience with Microsoft Defender for Endpoint and KQL.",
+   "checked": "2026-12-30"
+  }
+ ]
+}

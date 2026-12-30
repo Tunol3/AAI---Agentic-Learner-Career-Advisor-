@@ -7,21 +7,21 @@
 ### Intelligent agents
 - [ ] Implement the Learning Planner Agent: create roadmaps from selected careers, skill gaps, learner constraints and progress.
 - [ ] Implement the Evaluation Agent: evaluate evidence, relevance and roadmap feasibility; return approval or revision feedback.
-- [ ] Define system prompts and tool access for both agents.
+- [x] Define system prompts and tool access for both agents.
 
 ### Knowledge base and RAG
-- [ ] Collect and normalize ESCO occupation/skill records and relevant career knowledge.
-- [ ] Implement data ingestion, document chunking, embeddings and ChromaDB indexing.
-- [ ] Implement semantic retrieval with source metadata.
+- [x] Collect and normalize ESCO occupation/skill records and relevant career knowledge.
+- [x] Implement data ingestion, document chunking, embeddings and ChromaDB indexing.
+- [x] Implement semantic retrieval with source metadata.
 - [ ] Expose the retrieval tool to the Career Advisor and Learning Planner.
 
 ### Learning tools
-- [ ] Implement learning schedule calculation.
-- [ ] Implement roadmap constraint validation.
+- [x] Implement learning schedule calculation.
+- [x] Implement roadmap constraint validation.
 
 ### MCP — Course catalogue
-- [ ] Create and maintain the curated course catalogue.
-- [ ] Implement course retrieval and filtering by skill, level, budget and prerequisites.
+- [x] Create and maintain the curated course catalogue.
+- [x] Implement course retrieval and filtering by skill, level, budget and prerequisites.
 - [ ] Expose `search_courses` and `get_course_details` through the shared MCP server.
 - [ ] Enable the Learning Planner to invoke course tools through the MCP client.
 
@@ -41,3 +41,48 @@
 - Planner and Evaluator prompts
 
 Shared: `models/`, `app.py`, `ui/`
+
+## Setup
+
+Needs Python 3.12. From the repository root:
+
+```powershell
+uv venv --python 3.12 .venv
+uv pip install --python .venv -r requirements.txt
+.venv\Scripts\python -m agents.demo --offline
+```
+
+The first run downloads the embedding model and builds the index in `.chroma/`.
+For the real agents, copy `.env.example` to `.env`, set the model and run
+`python -m agents.demo` without `--offline`. Tests: `python -m pytest`, or
+`python -m pytest -m "not embeddings"` for the fast ones.
+
+## Interfaces for integration
+
+| Natalia needs | Use |
+| --- | --- |
+| Course tools on the MCP server | `mcp_server.course_tools.register(server)`, with `server` an `mcp.server.MCPServer` (MCP SDK 2) |
+| Evidence for the Career Advisor | `rag.knowledge.retrieval_tool(kb)` |
+| A learner's words as an ESCO skill | `kb.match_skill("data cleaning")`, None when nothing is close |
+| Plan or revise | `LearningPlanner(llm, kb, call_course_tool).run(request, previous, feedback)` |
+| Check a roadmap or a career recommendation | `EvaluationAgent(llm, kb).evaluate_roadmap(roadmap, request)`, `.evaluate_recommendation(recommendation)` |
+
+`call_course_tool(name, arguments)` returns the tool's structured result. The
+shared MCP client can provide it; until then `course_tools.mcp_caller(server)` does.
+
+## To agree with Natalia
+
+- `models/schemas.py` is a proposal. Skills and occupations are identified by ESCO URI everywhere.
+- The Career Advisor computes the skill gaps and passes them in `PlanningRequest`; the Planner does not recompute them.
+- The catalogue and roadmap contain microcredentials, to match the course topic.
+- Added outside the planned structure: `agents/llm.py`, `agents/demo.py`, `rag/skills.py`, `tests/`.
+
+## Log
+
+### 2026-12-30 (with Claude)
+
+- Knowledge base: 12 IT occupations and 338 skills from the ESCO API, 41 microcredentials, 421 indexed chunks.
+- Catalogue: provider facts were read from the provider pages. The ESCO skill mapping is ours and needs a human review.
+- Planner, Evaluator, tools and MCP course tools written; 46 tests pass. The agent tests use a scripted model.
+- Not done: a run with a real language model, registration on the shared MCP server, career guides, user interface.
+- Known gap: no free credential covers the essential skills of a user interface designer or an ICT business analyst.
